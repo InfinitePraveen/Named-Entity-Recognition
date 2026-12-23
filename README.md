@@ -133,9 +133,9 @@ This project demonstrates:
 
 ## Profiles
 
-**GitHub:** https://github.com/InfinitePraveen
+**GitHub:** [InfinitePraveen](https://github.com/InfinitePraveen)
 
-**LinkedIn:** https://www.linkedin.com/in/infinitepraveen/
+**LinkedIn:** [Praveen Kumar](https://www.linkedin.com/in/infinitepraveen/)
 
 ## License
 
